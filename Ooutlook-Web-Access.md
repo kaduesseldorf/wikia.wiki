@@ -15,4 +15,9 @@ Der Outlook Web Access bietet Mitarbeitern und Lehrbeauftragten der KAD eine mob
    Dies wird anschaulich mit Max Mustermann durchgeführt, welcher den Login "mustermann" hat.
 
 
+![](https://raw.githubusercontent.com/kaduesseldorf/wikia/master/OWA.png)
+
+
+   ### Die Verwendung der Domäne "kunstakademie\", mit dem Forward Slash ist dabei es­sen­zi­ell.
+
 
