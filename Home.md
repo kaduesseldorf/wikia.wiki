@@ -6,8 +6,16 @@ Sie erhalten hier Hilfestellungen zu folgenden Probleme:
 
 1. Nutzung des Outlook Web Access
 2. Einbindung des Mail-Kontos 
-   2a. in Windows\\
-   2b. in MacOS\\
+
+   2a. in Windows
+
+***
+
+   2b. in MacOS
+
    2c. in Android
+
    2d. in iOs
+
 3. Fernwartung - TeamViewer
+
