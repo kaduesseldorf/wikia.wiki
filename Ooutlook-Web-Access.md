@@ -11,7 +11,14 @@ Der Outlook Web Access bietet Mitarbeitern und Lehrbeauftragten der KAD eine mob
 
 2. Bestätigen Sie die Meldung, dass Sie einverstanden sind diese Seite zu besuchen. 
 
-3. Sie gelangen zu der Anmeldemaske welche Sie wie folgt, mit ihren Login Daten füllen, 
+3. Sie gelangen zu der Anmeldemaske welche Sie wie folgt, mit ihren Login Daten füllen.
+   Dies wird anschaulich mit Max Mustermann durchgeführt, welcher den Login "mustermann" hat.
+
+
+
+
+
+
 
 
 
