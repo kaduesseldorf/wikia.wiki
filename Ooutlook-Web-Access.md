@@ -1,0 +1,18 @@
+### Nutzung des Outlook Web Access
+
+
+Der Outlook Web Access bietet Mitarbeitern und Lehrbeauftragten der KAD eine mobile Version um schnell den Mail Verkehr einzusehen. Befinden Sie sich in einem externen Netz (privates Wlan, Mobilfunknetz) so befolgen Sie bitte diese Schritte um sich einzuloggen:
+
+1. Rufen Sie Adresse  
+
+   [https://kua001ex001.kunstakademie.de/owa](https://kua001ex001.kunstakademie.de/owa)
+
+   in ihrem Webbrowser auf. 
+
+2. Bestätigen Sie die Meldung, dass Sie einverstanden sind diese Seite zu besuchen. 
+
+3. Sie gelangen zu der Anmeldemaske welche Sie wie folgt, mit ihren Login Daten füllen, 
+
+
+
+
