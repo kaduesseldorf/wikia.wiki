@@ -16,4 +16,5 @@ Nach dem Download fahren Sie wie folgt fort,
 ![https://raw.githubusercontent.com/kaduesseldorf/wikia/master/Spark2.png](https://raw.githubusercontent.com/kaduesseldorf/wikia/master/Spark2.png)
 
 
+Die oben angegebenen Schritte sind anschaulich mit Max Mustermann durchgeführt, welcher den Login "mustermann" hat.
 
