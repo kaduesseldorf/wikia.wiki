@@ -5,7 +5,7 @@ Der Outlook Web Access bietet Mitarbeitern und Lehrbeauftragten der KAD eine mob
 
 1. Rufen Sie Adresse  
 
-   [https://kua001ex001.kunstakademie.de/owa](https://kua001ex001.kunstakademie.de/owa)
+   [https://mail.kunstakademie-duesseldorf.de/owa](https://mail.kunstakademie-duesseldorf.de/owa)
 
    in ihrem Webbrowser auf. 
 
